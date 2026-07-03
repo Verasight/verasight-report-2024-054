@@ -1,0 +1,211 @@
+question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,unweighted_n,is_missing,source_url
+2024-054_q1,1,Six more weeks of winter,0.705241697628771,70.52,705.2416976287727,721,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q1,2,Spring is right around the corner,0.2014121571241434,20.14,201.4121571241439,192,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q1,3,Winter is warmer than usual,0.0362104625476676,3.62,36.21046254766769,35,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q1,4,This doesn't tell us anything,0.01834038983227134,1.83,18.340389832271388,18,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q1,5,Don't know,0.03879529286714661,3.88,38.795292867146706,34,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q10,1,Virtual Private Network (VPN),0.1969368541211371,19.69,196.9368541211376,205,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q10,2,Ad Blocker,0.2821653738047809,28.22,282.1653738047816,283,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q10,3,Encryption,0.11482525297538071,11.48,114.82525297538099,126,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q10,4,Private browser or Incognito Mode,0.28025678057236986,28.03,280.25678057237053,269,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q10,5,Password manager,0.3508784942493421,35.09,350.87849424934296,358,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q10,6,None of the above,0.32089254231688963,32.09,320.89254231689046,323,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q11,1,I do not talk to people in other countries,0.5314565929771072,53.15,531.4565929771086,516,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q11,2,More than once a week,0.06406859060627124,6.41,64.0685906062714,64,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q11,3,About once a week,0.06941827117940727,6.94,69.41827117940744,77,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q11,4,Every other week,0.060021178789157324,6,60.021178789157474,61,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q11,5,About once a month,0.09046677519080545,9.05,90.46677519080568,90,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q11,6,Less than once a month,0.1845685912572514,18.46,184.56859125725185,192,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q12,1,Yes,0.3588168549635671,35.88,358.81685496356795,344,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q12,2,No,0.6411831450364329,64.12,641.1831450364346,656,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q13,1,Strongly agree,0.42528283284553725,42.53,425.28283284553834,444,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q13,2,Somewhat agree,0.40291924865449147,40.29,402.9192486544925,392,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q13,3,Somewhat disagree,0.11982212812016632,11.98,119.82212812016662,116,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q13,4,Strongly disagree,0.051975790379804925,5.2,51.975790379805055,48,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q14,1,"To achieve a sustainable future, we must create incremental change within current societal structures",0.4381138810695428,43.81,438.1138810695439,456,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q14,2,The work towards a sustainable future requires that we radically change our society,0.35300096077311927,35.3,353.00096077312014,340,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q14,3,A sustainable future is impossible/impractical,0.09989073812149113,9.99,99.89073812149138,96,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q14,4,The future is already sustainable,0.1089944200358468,10.9,108.99442003584709,108,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q15,1,Too much focus on DEI,0.2931998510912041,29.32,293.19985109120483,309,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q15,2,The right amount of focus on DEI,0.22483731678690644,22.48,224.837316786907,232,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q15,3,Too little focus on DEI,0.268607505663774,26.86,268.6075056637747,270,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q15,4,Don't know,0.1910139685966424,19.1,191.01396859664288,172,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q15,5,Prefer not to answer,0.022341357861473045,2.23,22.3413578614731,17,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q16,1,Focus on DEI hurts these institutions,0.2542940407683244,25.43,254.29404076832506,268,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q16,2,Focus on DEI neither hurts nor helps these instutions,0.21913962762924688,21.91,219.13962762924743,213,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q16,3,Focus on DEI helps these institutions,0.3533494457095607,35.33,353.3494457095616,370,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q16,4,Don't know,0.17321688589286796,17.32,173.2168858928684,149,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q17,1,Strongly disagree,0.3536669653333029,35.37,353.6669653333038,368,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q17,2,Somewhat disagree,0.17522986051274875,17.52,175.22986051274918,173,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q17,3,Somewhat agree,0.2332507748917151,23.33,233.2507748917157,226,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q17,4,Strongly agree,0.12130459240884954,12.13,121.30459240884984,122,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q17,5,Don’t know,0.1165478068533837,11.65,116.54780685338399,111,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q18,1,Strongly agree,0.37909488914725253,37.91,379.09488914725347,382,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q18,2,Somewhat agree,0.3173557947645752,31.74,317.355794764576,330,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q18,3,Somewhat disagree,0.18963539290455855,18.96,189.63539290455904,188,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q18,4,Strongly disagree,0.11391392318361367,11.39,113.91392318361395,100,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q19,1,Strongly Disagree,0.05835425287508293,5.84,58.35425287508308,52,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q19,2,Disagree,0.08248812594189572,8.25,82.48812594189593,71,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q19,3,Neither Disagree nor Agree,0.213387353492433,21.34,213.38735349243353,196,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q19,4,Agree,0.3562030109776665,35.62,356.20301097766736,371,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q19,5,Strongly Agree,0.2704508896780646,27.05,270.45088967806527,291,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q19,6,I don't know,0.019116367034857255,1.91,19.1163670348573,19,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q2,1,Great,0.1457110197195505,14.57,145.71101971955088,156,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q2,2,Very Good,0.2635852344617041,26.36,263.5852344617048,285,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q2,3,Good,0.3927873488138684,39.28,392.78734881386936,380,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q2,4,Not so good,0.17104458673306797,17.1,171.0445867330684,156,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q2,5,Not at all good,0.026871810271809047,2.69,26.871810271809114,23,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q20,1,You were turned down for credit,0.20755780426690335,20.76,207.55780426690387,193,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q20,2,"You were approved for credit, but not given as much as you applied for",0.16034652690667697,16.03,160.34652690667738,166,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q20,3,You put off applying for credit because you thought you might be turned down,0.15863300191378313,15.86,158.63300191378352,157,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q20,4,None of the above,0.5874084482908298,58.74,587.4084482908313,600,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q21,1,Yes,0.2765210374393195,27.65,276.5210374393202,278,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q21,2,No,0.7234789625606804,72.35,723.4789625606822,722,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q22,1,Strongly support,0.15851139957417495,15.85,158.51139957417536,163,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q22,2,Somewhat support,0.17674127248921614,17.67,176.74127248921658,179,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q22,3,Neither support nor oppose,0.37490519239563685,37.49,374.9051923956378,354,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q22,4,Somewhat oppose,0.1599432727950544,15.99,159.9432727950548,169,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q22,5,Strongly oppose,0.12989886274591755,12.99,129.89886274591788,135,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q23,1,Joe Biden,0.3235310805554112,32.35,323.531080555412,359,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q23,2,Donald Trump,0.4430448219080901,44.3,443.0448219080912,420,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q23,3,Someone else,0.06629823992839701,6.63,66.29823992839717,60,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q23,4,Not sure,0.1671258576081017,16.71,167.1258576081021,161,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q24,1,0-25%,0.4429747754666898,44.3,442.9747754666909,475,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q24,2,25-50%,0.35399851930230664,35.4,353.9985193023075,337,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q24,3,50-75%,0.1573548458755382,15.74,157.3548458755386,146,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q24,4,75-100%,0.04567185935546534,4.57,45.67185935546546,42,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q25,1,Taylor Swift,0.11602790860011548,11.6,116.02790860011578,121,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q25,2,Lebron James,0.12145111650379498,12.15,121.45111650379528,121,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q25,3,Dolly Parton,0.1446318712765658,14.46,144.63187127656616,140,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q25,4,Dwayne “The Rock” Johnson,0.1201432945693808,12.01,120.1432945693811,107,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q25,5,None of the above,0.6645944630462063,66.46,664.5944630462079,675,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q26,1,I don't make purchase decisions at my job,0.49694202407250393,49.69,496.94202407250515,485,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q26,2,Very Likely,0.08534218514703514,8.53,85.34218514703535,92,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q26,3,Likely,0.1940988254397416,19.41,194.0988254397421,189,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q26,4,Unlikely,0.13895841258519592,13.9,138.95841258519627,145,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q26,5,Very Unlikely,0.08465855275552339,8.47,84.6585527555236,89,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q27,1,I thought the topic was interesting,0.27021915602047686,27.02,270.21915602047756,277,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q27,2,I like to do surveys,0.5716386461257668,57.16,571.6386461257682,579,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q27,3,Good visual design,0.09584663049554051,9.58,95.84663049554075,93,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q27,4,It wasn’t too long,0.16900869457837592,16.9,169.00869457837635,170,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q27,5,The incentive,0.48505603474615855,48.51,485.05603474615975,484,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q27,6,Other,0.01750097000450311,1.75,17.500970004503156,15,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q28,1,Extremely accurate,0.07381821820703294,7.38,73.81821820703313,69,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q28,2,Very accurate,0.2791211482243057,27.91,279.1211482243064,274,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q28,3,Somewhat accurate,0.5651181969837336,56.51,565.118196983735,569,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q28,4,Not very accurate,0.07552033100866852,7.55,75.5203310086687,83,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q28,5,Not at all accurate,0.006422105576259322,0.64,6.422105576259338,5,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q29,1,Extremely trustworthy,0.08029839521056653,8.03,80.29839521056674,68,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q29,2,Very trustworthy,0.2535585188566319,25.36,253.55851885663253,256,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q29,3,Somewhat trustworthy,0.5769082129347961,57.69,576.9082129347976,582,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q29,4,Not very trustworthy,0.07234190642137411,7.23,72.34190642137429,79,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q29,5,Not at all trustworthy,0.01689296657663133,1.69,16.89296657663137,15,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q3,1,I often feel this way,0.1342678326209884,13.43,134.26783262098874,117,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q3,2,I sometimes feel this way,0.3682125770085618,36.82,368.21257700856273,358,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q3,3,I rarely feel this way,0.3193908204755285,31.94,319.3908204755293,339,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q3,4,I never feel this way,0.17812876989492124,17.81,178.12876989492167,186,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q30,1,Extremely important,0.1502355850967262,15.02,150.23558509672657,139,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q30,2,Very important,0.33909681209453013,33.91,339.096812094531,333,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q30,3,Somewhat important,0.404355410338606,40.44,404.355410338607,417,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q30,4,Not very important,0.08655302300135538,8.66,86.5530230013556,92,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q30,5,Not at all important,0.01975916946878232,1.98,19.759169468782368,19,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q31,1,Very likely,0.2025705191312862,20.26,202.57051913128672,202,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q31,2,Likely,0.1812125370827918,18.12,181.21253708279227,182,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q31,3,Somewhat likely,0.25073800323634865,25.07,250.7380032363493,252,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q31,4,Not likely,0.2688768510313025,26.89,268.87685103130315,271,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q31,5,I would never participate in a phone survey,0.0966020895182708,9.66,96.60208951827104,93,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q32,1,Yes,0.5500061696134061,55,550.0061696134075,537,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q32,2,No,0.09454229946253855,9.45,94.54229946253878,95,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q32,3,Maybe,0.35545153092405535,35.55,355.4515309240562,368,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q33,1,Very likely,0.23369455888643134,23.37,233.69455888643193,229,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q33,2,Likely,0.4181029227841388,41.81,418.1029227841398,411,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q33,3,Not very likely,0.22712630323078634,22.71,227.1263032307869,238,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q33,4,Not at all likely,0.1210762150986435,12.11,121.0762150986438,122,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q34,1,It would become my preferred incentive offer,0.3370128531610974,33.7,337.01285316109823,330,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q34,2,It would be one I would likely choose,0.5605736049228104,56.06,560.5736049228118,572,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q34,3,It would not interest me,0.10241354191609219,10.24,102.41354191609244,98,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q35,1,Yes,0.3871311451005446,38.71,387.13114510054555,380,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q35,2,No,0.21226435677346928,21.23,212.2643567734698,221,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q35,3,It depends on who is asking,0.4006044981259861,40.06,400.6044981259871,399,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q36,1,Yes,0.925673983367206,92.57,925.6739833672083,931,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q36,2,No,0.06923140349546265,6.92,69.23140349546283,65,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q36,3,Prefer not to answer,0.005094613137331361,0.51,5.094613137331374,4,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q37,1,Female,0.5173836582485358,51.74,517.3836582485371,487,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q37,2,Male,0.4826163417514641,48.26,482.6163417514653,513,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q38,1,I would be very open to this,0.08063981767319359,8.06,80.63981767319379,78,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q38,2,I would probably be open to this,0.1160646248022018,11.61,116.06462480220209,117,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q38,3,I’m not sure either way,0.1365056862826159,13.65,136.50568628261624,131,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q38,4,I would probably not be open to this,0.1340416443765232,13.4,134.04164437652352,135,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q38,5,I would definitely not be open to this,0.5327482268654654,53.27,532.7482268654668,539,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q39,1,Yes and most people see me as that,0.2156866789250349,21.57,215.68667892503544,188,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q39,2,Yes but most people don’t see me as that,0.0873122889982914,8.73,87.31228899829162,84,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q39,3,No but most people see me as that,0.05174670974792741,5.17,51.74670974792754,50,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q39,4,No and most people don’t see me as that,0.5732949208533092,57.33,573.2949208533107,620,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q39,5,Not sure,0.07195940147543699,7.2,71.95940147543716,58,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q4,1,In the past week,0.034054805772339214,3.41,34.0548057723393,35,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q4,2,In the past month,0.09196926744087475,9.2,91.96926744087497,99,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q4,3,In the past 3 months,0.11713819471332859,11.71,117.13819471332889,122,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q4,4,In the past 6 months,0.10544929844176876,10.54,105.44929844176902,112,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q4,5,In the past year,0.1577779348027528,15.78,157.77793480275318,166,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q4,6,More than one year ago,0.44663717601147285,44.66,446.63717601147397,430,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q4,7,Never,0.04697332281746305,4.7,46.97332281746316,36,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q40,1,Yes,0.3533208450117819,35.33,353.3208450117828,334,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q40,2,No,0.604602921355203,60.46,604.6029213552046,632,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q40,3,Not sure,0.042076233633014944,4.21,42.07623363301505,34,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q41,1,0-10%,0.23213337010276003,23.21,232.1333701027606,233,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q41,2,11-20%,0.24705460321255046,24.71,247.0546032125511,254,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q41,3,21-30%,0.24189641855131214,24.19,241.89641855131273,248,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q41,4,31% or greater,0.27891560813337735,27.89,278.91560813337804,265,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q42,1,Definitely morally better than the average person,0.14294249833659017,14.29,142.94249833659052,142,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q42,2,Probably morally better than the average person,0.2764388134021124,27.64,276.4388134021131,291,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q42,3,About average,0.4243482663315518,42.43,424.34826633155285,432,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q42,4,Probably morally worse than the average person,0.06214637030594768,6.21,62.14637030594784,59,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q42,5,Definitely morally worse than the average person,0.021497731273268556,2.15,21.49773127326861,16,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q42,6,I don’t know,0.07262632035052939,7.26,72.62632035052957,60,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q43,1,Rap/hip-hop,0.15781659330054515,15.78,157.81659330054555,138,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q43,2,Country,0.13976317831686702,13.98,139.76317831686737,145,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q43,3,Pop,0.1548318130482834,15.48,154.83181304828378,153,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q43,4,Rock,0.26850410541408476,26.85,268.5041054140854,284,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q43,5,Classical,0.058736247816893815,5.87,58.736247816893965,63,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q43,6,Jazz,0.07420367794830593,7.42,74.20367794830611,80,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q43,7,Other,0.1461443841550199,14.61,146.14438415502028,137,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q44,1,Nintendo Switch,0.18606528665474215,18.61,186.0652866547426,174,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q44,2,Sony PlayStation 5,0.21146186765785657,21.15,211.4618676578571,211,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q44,3,Xbox Series X,0.1707150382165779,17.07,170.71503821657834,168,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q44,4,Other,0.12576788209580175,12.58,125.76788209580207,105,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q44,5,I do not own a gaming console,0.49269949151220166,49.27,492.6994915122029,520,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q45,1,"Yes, I have named my car",0.2768317900546623,27.68,276.831790054663,276,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q45,2,"No, I have not named my car",0.5828793989373794,58.29,582.8793989373809,612,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q45,3,I do not own a car,0.1402888110079583,14.03,140.28881100795863,112,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q46,1,Pepperoni,0.5591263674440726,55.91,559.126367444074,550,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q46,2,Pineapple,0.33015659580371,33.02,330.1565958037108,336,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q46,3,Olives,0.3531538272758647,35.32,353.1538272758656,365,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q46,4,Canadian Bacon,0.3569824805656792,35.7,356.98248056568013,365,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q46,5,Onion,0.4025351115982953,40.25,402.5351115982963,410,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q46,6,Bell Pepper,0.36847162443817616,36.85,368.47162443817706,377,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q46,7,Chicken,0.3250202727423169,32.5,325.0202727423177,325,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q46,8,None of the above,0.05739735129388684,5.74,57.397351293886985,58,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q5,1,Very likely,0.2626304431691232,26.26,262.63044316912385,259,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q5,2,Somewhat likely,0.28603766382390017,28.6,286.03766382390086,283,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q5,3,Not very likely,0.18554411630840964,18.55,185.5441163084101,195,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q5,4,Not at all likely,0.13421028505769594,13.42,134.21028505769627,137,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q5,5,Not sure,0.13157749164087112,13.16,131.57749164087144,126,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q6,1,Very prepared,0.07930045227663313,7.93,79.30045227663332,82,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q6,2,Somewhat prepared,0.36286072701126093,36.29,362.8607270112618,397,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q6,3,Neither prepared nor unprepared,0.20736370935771356,20.74,207.36370935771407,200,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q6,4,Somewhat unprepared,0.20748586792213078,20.75,207.4858679221313,197,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q6,5,Very unprepared,0.1429892434322616,14.3,142.98924343226196,124,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q7,1,The product is flavored with minimally processed ingredients,0.26947125593679827,26.95,269.47125593679897,259,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q7,2,The product is flavored with ingredients that are derived from natural products but may be highly processed,0.45560340837348606,45.56,455.6034083734872,463,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q7,3,The phrase “naturally flavored” does not communicate anything about the ingredients used to flavor the product,0.19491097445370406,19.49,194.91097445370454,212,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q7,4,Other,0.005748676564635691,0.57,5.748676564635705,5,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q7,5,Don’t know,0.07426568467137587,7.43,74.26568467137605,61,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q8,1,Yes,0.23503397618983046,23.5,235.03397618983104,252,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q8,2,No,0.1452718579211961,14.53,145.27185792119647,151,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q8,3,It depends on genetics or other factors,0.5422505555775221,54.23,542.2505555775234,532,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q8,4,I don’t know,0.07744361031145142,7.74,77.44361031145161,65,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q9,1,140,0.1562148696975579,15.62,156.2148696975583,169,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q9,2,200,0.09898433188241383,9.9,98.98433188241408,96,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q9,3,280,0.1756216137378713,17.56,175.62161373787174,186,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q9,4,500,0.09691592805712321,9.69,96.91592805712345,90,false,https://verasight-aapor-2024.tiiny.co
+2024-054_q9,5,I don't know,0.4722632566250337,47.23,472.2632566250349,459,false,https://verasight-aapor-2024.tiiny.co

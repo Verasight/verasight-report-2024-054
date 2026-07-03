@@ -1,0 +1,211 @@
+question_id,option_id,option_label,is_missing
+2024-054_q1,1,Six more weeks of winter,false
+2024-054_q1,2,Spring is right around the corner,false
+2024-054_q1,3,Winter is warmer than usual,false
+2024-054_q1,4,This doesn't tell us anything,false
+2024-054_q1,5,Don't know,false
+2024-054_q10,1,Virtual Private Network (VPN),false
+2024-054_q10,2,Ad Blocker,false
+2024-054_q10,3,Encryption,false
+2024-054_q10,4,Private browser or Incognito Mode,false
+2024-054_q10,5,Password manager,false
+2024-054_q10,6,None of the above,false
+2024-054_q11,1,I do not talk to people in other countries,false
+2024-054_q11,2,More than once a week,false
+2024-054_q11,3,About once a week,false
+2024-054_q11,4,Every other week,false
+2024-054_q11,5,About once a month,false
+2024-054_q11,6,Less than once a month,false
+2024-054_q12,1,Yes,false
+2024-054_q12,2,No,false
+2024-054_q13,1,Strongly agree,false
+2024-054_q13,2,Somewhat agree,false
+2024-054_q13,3,Somewhat disagree,false
+2024-054_q13,4,Strongly disagree,false
+2024-054_q14,1,"To achieve a sustainable future, we must create incremental change within current societal structures",false
+2024-054_q14,2,The work towards a sustainable future requires that we radically change our society,false
+2024-054_q14,3,A sustainable future is impossible/impractical,false
+2024-054_q14,4,The future is already sustainable,false
+2024-054_q15,1,Too much focus on DEI,false
+2024-054_q15,2,The right amount of focus on DEI,false
+2024-054_q15,3,Too little focus on DEI,false
+2024-054_q15,4,Don't know,false
+2024-054_q15,5,Prefer not to answer,false
+2024-054_q16,1,Focus on DEI hurts these institutions,false
+2024-054_q16,2,Focus on DEI neither hurts nor helps these instutions,false
+2024-054_q16,3,Focus on DEI helps these institutions,false
+2024-054_q16,4,Don't know,false
+2024-054_q17,1,Strongly disagree,false
+2024-054_q17,2,Somewhat disagree,false
+2024-054_q17,3,Somewhat agree,false
+2024-054_q17,4,Strongly agree,false
+2024-054_q17,5,Don’t know,false
+2024-054_q18,1,Strongly agree,false
+2024-054_q18,2,Somewhat agree,false
+2024-054_q18,3,Somewhat disagree,false
+2024-054_q18,4,Strongly disagree,false
+2024-054_q19,1,Strongly Disagree,false
+2024-054_q19,2,Disagree,false
+2024-054_q19,3,Neither Disagree nor Agree,false
+2024-054_q19,4,Agree,false
+2024-054_q19,5,Strongly Agree,false
+2024-054_q19,6,I don't know,false
+2024-054_q2,1,Great,false
+2024-054_q2,2,Very Good,false
+2024-054_q2,3,Good,false
+2024-054_q2,4,Not so good,false
+2024-054_q2,5,Not at all good,false
+2024-054_q20,1,You were turned down for credit,false
+2024-054_q20,2,"You were approved for credit, but not given as much as you applied for",false
+2024-054_q20,3,You put off applying for credit because you thought you might be turned down,false
+2024-054_q20,4,None of the above,false
+2024-054_q21,1,Yes,false
+2024-054_q21,2,No,false
+2024-054_q22,1,Strongly support,false
+2024-054_q22,2,Somewhat support,false
+2024-054_q22,3,Neither support nor oppose,false
+2024-054_q22,4,Somewhat oppose,false
+2024-054_q22,5,Strongly oppose,false
+2024-054_q23,1,Joe Biden,false
+2024-054_q23,2,Donald Trump,false
+2024-054_q23,3,Someone else,false
+2024-054_q23,4,Not sure,false
+2024-054_q24,1,0-25%,false
+2024-054_q24,2,25-50%,false
+2024-054_q24,3,50-75%,false
+2024-054_q24,4,75-100%,false
+2024-054_q25,1,Taylor Swift,false
+2024-054_q25,2,Lebron James,false
+2024-054_q25,3,Dolly Parton,false
+2024-054_q25,4,Dwayne “The Rock” Johnson,false
+2024-054_q25,5,None of the above,false
+2024-054_q26,1,I don't make purchase decisions at my job,false
+2024-054_q26,2,Very Likely,false
+2024-054_q26,3,Likely,false
+2024-054_q26,4,Unlikely,false
+2024-054_q26,5,Very Unlikely,false
+2024-054_q27,1,I thought the topic was interesting,false
+2024-054_q27,2,I like to do surveys,false
+2024-054_q27,3,Good visual design,false
+2024-054_q27,4,It wasn’t too long,false
+2024-054_q27,5,The incentive,false
+2024-054_q27,6,Other,false
+2024-054_q28,1,Extremely accurate,false
+2024-054_q28,2,Very accurate,false
+2024-054_q28,3,Somewhat accurate,false
+2024-054_q28,4,Not very accurate,false
+2024-054_q28,5,Not at all accurate,false
+2024-054_q29,1,Extremely trustworthy,false
+2024-054_q29,2,Very trustworthy,false
+2024-054_q29,3,Somewhat trustworthy,false
+2024-054_q29,4,Not very trustworthy,false
+2024-054_q29,5,Not at all trustworthy,false
+2024-054_q3,1,I often feel this way,false
+2024-054_q3,2,I sometimes feel this way,false
+2024-054_q3,3,I rarely feel this way,false
+2024-054_q3,4,I never feel this way,false
+2024-054_q30,1,Extremely important,false
+2024-054_q30,2,Very important,false
+2024-054_q30,3,Somewhat important,false
+2024-054_q30,4,Not very important,false
+2024-054_q30,5,Not at all important,false
+2024-054_q31,1,Very likely,false
+2024-054_q31,2,Likely,false
+2024-054_q31,3,Somewhat likely,false
+2024-054_q31,4,Not likely,false
+2024-054_q31,5,I would never participate in a phone survey,false
+2024-054_q32,1,Yes,false
+2024-054_q32,2,No,false
+2024-054_q32,3,Maybe,false
+2024-054_q33,1,Very likely,false
+2024-054_q33,2,Likely,false
+2024-054_q33,3,Not very likely,false
+2024-054_q33,4,Not at all likely,false
+2024-054_q34,1,It would become my preferred incentive offer,false
+2024-054_q34,2,It would be one I would likely choose,false
+2024-054_q34,3,It would not interest me,false
+2024-054_q35,1,Yes,false
+2024-054_q35,2,No,false
+2024-054_q35,3,It depends on who is asking,false
+2024-054_q36,1,Yes,false
+2024-054_q36,2,No,false
+2024-054_q36,3,Prefer not to answer,false
+2024-054_q37,1,Female,false
+2024-054_q37,2,Male,false
+2024-054_q38,1,I would be very open to this,false
+2024-054_q38,2,I would probably be open to this,false
+2024-054_q38,3,I’m not sure either way,false
+2024-054_q38,4,I would probably not be open to this,false
+2024-054_q38,5,I would definitely not be open to this,false
+2024-054_q39,1,Yes and most people see me as that,false
+2024-054_q39,2,Yes but most people don’t see me as that,false
+2024-054_q39,3,No but most people see me as that,false
+2024-054_q39,4,No and most people don’t see me as that,false
+2024-054_q39,5,Not sure,false
+2024-054_q4,1,In the past week,false
+2024-054_q4,2,In the past month,false
+2024-054_q4,3,In the past 3 months,false
+2024-054_q4,4,In the past 6 months,false
+2024-054_q4,5,In the past year,false
+2024-054_q4,6,More than one year ago,false
+2024-054_q4,7,Never,false
+2024-054_q40,1,Yes,false
+2024-054_q40,2,No,false
+2024-054_q40,3,Not sure,false
+2024-054_q41,1,0-10%,false
+2024-054_q41,2,11-20%,false
+2024-054_q41,3,21-30%,false
+2024-054_q41,4,31% or greater,false
+2024-054_q42,1,Definitely morally better than the average person,false
+2024-054_q42,2,Probably morally better than the average person,false
+2024-054_q42,3,About average,false
+2024-054_q42,4,Probably morally worse than the average person,false
+2024-054_q42,5,Definitely morally worse than the average person,false
+2024-054_q42,6,I don’t know,false
+2024-054_q43,1,Rap/hip-hop,false
+2024-054_q43,2,Country,false
+2024-054_q43,3,Pop,false
+2024-054_q43,4,Rock,false
+2024-054_q43,5,Classical,false
+2024-054_q43,6,Jazz,false
+2024-054_q43,7,Other,false
+2024-054_q44,1,Nintendo Switch,false
+2024-054_q44,2,Sony PlayStation 5,false
+2024-054_q44,3,Xbox Series X,false
+2024-054_q44,4,Other,false
+2024-054_q44,5,I do not own a gaming console,false
+2024-054_q45,1,"Yes, I have named my car",false
+2024-054_q45,2,"No, I have not named my car",false
+2024-054_q45,3,I do not own a car,false
+2024-054_q46,1,Pepperoni,false
+2024-054_q46,2,Pineapple,false
+2024-054_q46,3,Olives,false
+2024-054_q46,4,Canadian Bacon,false
+2024-054_q46,5,Onion,false
+2024-054_q46,6,Bell Pepper,false
+2024-054_q46,7,Chicken,false
+2024-054_q46,8,None of the above,false
+2024-054_q5,1,Very likely,false
+2024-054_q5,2,Somewhat likely,false
+2024-054_q5,3,Not very likely,false
+2024-054_q5,4,Not at all likely,false
+2024-054_q5,5,Not sure,false
+2024-054_q6,1,Very prepared,false
+2024-054_q6,2,Somewhat prepared,false
+2024-054_q6,3,Neither prepared nor unprepared,false
+2024-054_q6,4,Somewhat unprepared,false
+2024-054_q6,5,Very unprepared,false
+2024-054_q7,1,The product is flavored with minimally processed ingredients,false
+2024-054_q7,2,The product is flavored with ingredients that are derived from natural products but may be highly processed,false
+2024-054_q7,3,The phrase “naturally flavored” does not communicate anything about the ingredients used to flavor the product,false
+2024-054_q7,4,Other,false
+2024-054_q7,5,Don’t know,false
+2024-054_q8,1,Yes,false
+2024-054_q8,2,No,false
+2024-054_q8,3,It depends on genetics or other factors,false
+2024-054_q8,4,I don’t know,false
+2024-054_q9,1,140,false
+2024-054_q9,2,200,false
+2024-054_q9,3,280,false
+2024-054_q9,4,500,false
+2024-054_q9,5,I don't know,false

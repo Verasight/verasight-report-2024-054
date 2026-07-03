@@ -1,0 +1,21 @@
+{
+  "report_id": "2024-054",
+  "repo_name": "verasight-report-2024-054",
+  "title": "Verasight AAPOR Omnibus Survey #2024-054",
+  "wave_id": "2024-054",
+  "survey_id": "2024-054",
+  "source_report_url": "https://verasight-aapor-2024.tiiny.co",
+  "data_library_url": "https://data.verasight.io/",
+  "field_dates": {
+    "start": "2024-05-22",
+    "end": "2024-05-24"
+  },
+  "population": "US adults age 18+",
+  "mode": "online panel (Verasight Community)",
+  "sponsor": "Verasight",
+  "aapor_transparency": true,
+  "question_count": 46,
+  "modules": [
+    "Verasight AAPOR Omnibus Survey #2024-054"
+  ]
+}
